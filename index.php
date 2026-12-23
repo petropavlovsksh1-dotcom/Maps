@@ -41,5 +41,8 @@ $jsConfig = [
         window.mapSiteConfig = <?= json_encode( $jsConfig, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) ?>;
     </script>
     <script src="assets/script.js"></script>
+    <p class="admin-link">
+    <a href="admin.php?key=change-me-12345" target="_blank">⚙️ Настройки адреса</a>
+</p>
 </body>
 </html>
